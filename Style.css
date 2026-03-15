@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+
+.sidebar {
+    width: 300px;
+    height: 100vh;
+}
+
+.Contra
+{
+    display: flex;
+    justify-content: center;
+}
+
+#btnContrato
+{
+    background-color: #007bff;
+    color: white;             
+    border: none;           
+    padding: 10px 20px;    
+    border-radius: 5px;      
+    cursor: pointer;
+}
+
+#btnContrato:hover
+{
+    transform: scale(1.1);
+}
+
+.conteudo {
+    height: 100vh;
+}
+
+.apresentacao {
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.apresentacao h1 {
+    color: white;
+    margin-left: 25%;
+}
+
+.apresentacao p {
+    color: white;
+    font-size: 1.2rem;
+    text-align: justify;
+
+    margin-right: 15px;
+    margin-left: 25px;
+}
+
+
+/* estilos para a página de projetos */
+/* AINDA NÃO TEM NADA */
+
+
+/* estilos para a página de experiência profissional */
+
+    #header {
+        border-bottom: 2px solid white;
+        width: 107vh;
+        margin-bottom: 25px;
+
+        padding: 25px;
+    }
+
+    h5 {
+        color: green;
+    }
+
+    h6 {
+        margin-left: 40px;
+    }
+
+    #ul1 {
+        margin-left: 60px;
+    }
+
+    hr.divi {
+        border-style: dashed;
+    }
+
+    .separar
+    {
+        margin: 25px 0 20px 40px;
+    }
+
+    .separar:hover
+    {
+        transform: scale(1.1);
+        margin-left: 55px;
+    }
+/* estilos para a página de escolaridade */
+
+div p#pEscola {
+    margin-left: 100px;
+}
+
+#lista 
+{
+    margin-left: 10px;
+}

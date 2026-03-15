@@ -1,0 +1,55 @@
+/* ============================= */
+/* ESTILO PADRÃO */
+/* ============================= */
+
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+
+.sidebar {
+    width: 300px;
+    height: 100vh;
+}
+
+
+/* ============================= */
+/* PROJETO.HTML */
+/* ============================= */
+
+#projetoPage main
+{
+    width: 100%;
+    padding: 30px;
+}
+
+.tabelaProjetos
+{
+    width: 100%;
+    overflow-x: auto;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th
+{
+    border: 1px solid white;
+    padding: 10px;
+    background-color: #111;
+}
+
+td
+{
+    border: 1px solid white;
+    padding: 10px;
+}
+
+tr:hover
+{
+    background-color: #222;
+}
